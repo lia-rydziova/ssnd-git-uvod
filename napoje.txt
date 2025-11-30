@@ -1,1 +1,5 @@
 Zoznam nápojov:
+Voda
+Dzus
+Vino
+Cola

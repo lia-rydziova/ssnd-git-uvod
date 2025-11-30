@@ -1,1 +1,5 @@
 Zoznam jedál:
+Vyvar
+Maso
+Ryza
+Kolace
